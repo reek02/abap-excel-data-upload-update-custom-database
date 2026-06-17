@@ -1,5 +1,4 @@
-## 🏷️ Title
-**SAP ABAP Report for Excel Data Upload to Custom Table with Upsert Logic**
+## **SAP ABAP Report for Excel Data Upload to Custom Table with Upsert Logic**
 
 ---
 
@@ -74,7 +73,7 @@ sample-data/employee_template.xlsx
 ## ▶️ Execution Steps
 
 1. Create a custom table (`ZREEK_EMPLOYEE`) with relevant fields and some initial sample data
-2. Open transaction **SE38 / SA38**
+2. Open transaction **SE38**
 3. Execute program `ZREEK_EMP_EXCEL`
 4. Select Excel file using F4 help
 5. Run the report
@@ -114,4 +113,3 @@ Excel File → Upload → Convert → Internal Table → Validate → Map → Da
 ## 👨‍💻 Author
 
 Reekparna Sen  
-SAP ABAP Developer
