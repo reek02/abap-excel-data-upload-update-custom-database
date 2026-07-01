@@ -20,10 +20,10 @@ DATA: lv_file TYPE string.
 TYPES: BEGIN OF ty_excel,
          emp_id     TYPE zreek_employee-emp_id,
          emp_name   TYPE zreek_employee-emp_name,
-         age        TYPE string,   "changed
+         age        TYPE string,   "changed into string
          gender     TYPE zreek_employee-gender,
          dept       TYPE zreek_employee-dept,
-         salary     TYPE string,   "changed
+         salary     TYPE string,   "changed into string
          currency   TYPE zreek_employee-currency,
          join_date  TYPE zreek_employee-join_date,
        END OF ty_excel.
@@ -143,7 +143,7 @@ FORM process_data.
           lv_currency  TYPE string,
           lv_join_date TYPE string.
 
-    " ? Read columns by position (VERY IMPORTANT)
+    " Read columns by position (VERY IMPORTANT)
     ASSIGN COMPONENT 1 OF STRUCTURE <fs_row> TO FIELD-SYMBOL(<f1>).
     ASSIGN COMPONENT 2 OF STRUCTURE <fs_row> TO FIELD-SYMBOL(<f2>).
     ASSIGN COMPONENT 3 OF STRUCTURE <fs_row> TO FIELD-SYMBOL(<f3>).
